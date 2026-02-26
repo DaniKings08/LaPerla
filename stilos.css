@@ -1,0 +1,53 @@
+:root {
+  --primary: #ff9e00;
+  --secondary: #ff6b6b;
+  --accent: #4ecdc4;
+  --light: #f8f9fa;
+  --dark: #333;
+  --success: #28a745;
+  --error: #dc3545;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+}
+
+header h1 {
+  margin: 0 auto;
+  text-align: center;
+  margin-left: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img {
+  display: flex;
+  width: 100px;
+  height: 100px;
+}
+
+.menu {
+  background: #fffaca;
+  padding: 10px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+
+.workspace {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 100px;
+}

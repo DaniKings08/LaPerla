@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="icons/una perla brillante .png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="login.css" />
+    <title>La Perla</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Bienvenido a la mejor Tienda del Pais</h1>
+        <p class="subtitle">
+          Estamos encantados de tenerte aquí. ¿Listo para verte mejor?
+        </p>
+      </header>
+
+      <div class="demo-form">
+        <form id="exampleForm">
+          <div class="form-group">
+            <label for="name">¿Cómo te llamas?</label>
+            <input
+              type="text"
+              id="name"
+              class="form-control"
+              placeholder="Tu nombre completo"
+              required
+            />
+            <div class="error-message" id="nameError">
+              Por favor, ingresa tu nombre. Nos gusta tratar a nuestros amigos
+              por su nombre.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="name">¿Cual es tu apellido?</label>
+            <input
+              type="text"
+              id="lastname"
+              class="form-control"
+              placeholder="Tu apellido completo"
+              required
+            />
+            <div class="error-message" id="lastnameError">
+              Por favor, ingresa tu apellido. Nos gusta tratar a nuestros amigos
+              por su apellido.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Dirección de email</label>
+            <input
+              type="email"
+              id="email"
+              class="form-control"
+              placeholder="tu.email@ejemplo.com"
+              required
+            />
+            <div class="error-message" id="emailError">
+              Por favor, ingresa un email válido. Así podremos mantenernos en
+              contacto.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Crear contraseña</label>
+            <input
+              type="password"
+              id="password"
+              class="form-control"
+              placeholder="Mínimo 8 caracteres"
+              required
+            />
+            <div class="error-message" id="passwordError">
+              La contraseña debe tener al menos 8 caracteres. ¿Por qué no
+              pruebas con una combinación de letras y números?
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="newsletter"
+              >¿Te gustaría recibir nuestro boletín?</label
+            >
+            <select id="newsletter" class="form-control">
+              <option value="">Selecciona una opción</option>
+              <option value="yes">Sí, me encantaría estar al día</option>
+              <option value="no">No, por ahora</option>
+            </select>
+            <div class="error-message" id="newsletterError">
+              Por favor, selecciona una opción. Queremos respetar tus
+              preferencias.
+            </div>
+          </div>
+
+          <a href="page.html">
+            <button type="button">Crear mi cuenta</button>
+          </a>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      document
+        .getElementById("exampleForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          let isValid = true;
+
+          // Validar nombre
+          const name = document.getElementById("name");
+          const nameError = document.getElementById("nameError");
+          if (!name.value.trim()) {
+            nameError.style.display = "block";
+            isValid = false;
+          } else {
+            nameError.style.display = "none";
+          }
+
+          // Validar email
+          const email = document.getElementById("email");
+          const emailError = document.getElementById("emailError");
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email.value)) {
+            emailError.style.display = "block";
+            isValid = false;
+          } else {
+            emailError.style.display = "none";
+          }
+
+          // Validar contraseña
+          const password = document.getElementById("password");
+          const passwordError = document.getElementById("passwordError");
+          if (password.value.length < 8) {
+            passwordError.style.display = "block";
+            isValid = false;
+          } else {
+            passwordError.style.display = "none";
+          }
+
+          // Validar newsletter
+          const newsletter = document.getElementById("newsletter");
+          const newsletterError = document.getElementById("newsletterError");
+          if (!newsletter.value) {
+            newsletterError.style.display = "block";
+            isValid = false;
+          } else {
+            newsletterError.style.display = "none";
+          }
+
+          // Si es válido, mostrar mensaje de éxito
+          if (isValid) {
+            document.getElementById("successMessage").style.display = "block";
+          }
+        });
+    </script>
+  </body>
+</html>

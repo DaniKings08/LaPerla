@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diseño de Contenido - Principios y Metodología</title>
+    <style>
+      :root {
+        --primary: #2a9d8f;
+        --secondary: #264653;
+        --accent: #e9c46a;
+        --light: #f8f9fa;
+        --dark: #333;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: var(--dark);
+        background-color: #f5f5f5;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      header {
+        background: var(--primary);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        font-size: 1.2rem;
+        opacity: 0.9;
+      }
+
+      .content {
+        padding: 30px;
+      }
+
+      .principles {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        margin: 30px 0;
+      }
+
+      .principle {
+        background: var(--light);
+        padding: 20px;
+        border-radius: 8px;
+        border-left: 4px solid var(--accent);
+      }
+
+      .principle h3 {
+        color: var(--secondary);
+        margin-bottom: 10px;
+      }
+
+      .methodology {
+        background: var(--secondary);
+        color: white;
+        padding: 25px;
+        border-radius: 8px;
+        margin: 30px 0;
+      }
+
+      .methodology h2 {
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      .steps {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .step {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 15px;
+        border-radius: 8px;
+        width: 140px;
+        text-align: center;
+      }
+
+      .step-number {
+        display: block;
+        background: var(--accent);
+        color: var(--secondary);
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        line-height: 30px;
+        margin: 0 auto 10px;
+        font-weight: bold;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: var(--light);
+        color: var(--dark);
+        font-size: 0.9rem;
+      }
+
+      button {
+        background: var(--primary);
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      button:hover {
+        background: #e9c46a;
+      }
+
+      .principle-img {
+        width: 100%;
+        border-radius: 5px;
+        margin-top: 15px;
+      }
+
+      .principle-perla {
+        width: 80px;
+        margin-top: 10px;
+      }
+
+      @media (max-width: 768px) {
+        .principles {
+          grid-template-columns: 1fr;
+        }
+
+        .steps {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .step {
+          width: 100%;
+          max-width: 250px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>LA PERLA</h1>
+        <img
+          src="icons/una perla brillante .png"
+          alt=""
+          class="principle-perla"
+        />
+        <p class="subtitle">Para que te veas mejor</p>
+      </header>
+
+      <div class="content">
+        <div class="methodology">
+          <h2>Ropa exclusiva</h2>
+          <div class="steps">
+            <div class="step">
+              <span class="step-number">1</span>
+              <button>Camisas</button>
+            </div>
+            <div class="step">
+              <span class="step-number">2</span>
+              <button>Camisas</button>
+            </div>
+            <div class="step">
+              <span class="step-number">3</span>
+              <button>Camisas</button>
+            </div>
+            <div class="step">
+              <span class="step-number">4</span>
+              <button>Camisas</button>
+            </div>
+            <div class="step">
+              <span class="step-number">5</span>
+              <button>Camisas</button>
+            </div>
+          </div>
+        </div>
+
+        <h2>Principios Fundamentales</h2>
+        <div class="principles">
+          <div class="principle">
+            <h3>Centrado en el Usuario</h3>
+            <img
+              src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?q=80&w=388&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+              class="principle-img"
+            />
+          </div>
+
+          <div class="principle">
+            <h3>Basica blanca con diseño</h3>
+            <img
+              src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+              class="principle-img"
+            />
+          </div>
+
+          <div class="principle">
+            <h3>Consistencia</h3>
+            <img
+              src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2FtaXNhc3xlbnwwfHwwfHx8MA%3D%3D"
+              alt=""
+              class="principle-img"
+            />
+          </div>
+
+          <div class="principle">
+            <h3>Elegantes</h3>
+            <img
+              src="https://images.unsplash.com/photo-1602810320073-1230c46d89d4?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+              class="principle-img"
+            />
+          </div>
+
+          <div class="principle">
+            <h3>Set de Camisas basicas</h3>
+            <img
+              src="https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+              class="principle-img"
+            />
+          </div>
+
+          <div class="principle">
+            <h3>Set de camisas Overside</h3>
+            <img
+              src="https://plus.unsplash.com/premium_photo-1673356301514-2cad91907f74?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+              class="principle-img"
+            />
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>Ejemplo de principios y metodología de diseño de contenido</p>
+      </footer>
+    </div>
+  </body>
+</html>
