@@ -1,163 +1,140 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>La Perla</title>
-    <link rel="shortcut icon" href="icons/una perla brillante .png" type="image/x-icon">
+    <title>La Perla – Moda que te hace brillar</title>
+    <link rel="shortcut icon" href="icons/una perla brillante .png" type="image/x-icon" />
     <link rel="stylesheet" href="stilos.css" />
-    <meta name="description" content="La perla es una tienda de ropa que te ofrece estilos exoticos y elegantes."/>
-    <meta name="keywords" content="Ropa, Elegante, Exotico, Moda, La Perla" />
+    <meta name="description" content="La Perla: ropa exótica y elegante. Gafas, camisas retro y accesorios únicos con envío a todo el país." />
   </head>
-
   <body>
     <header>
-        <a href="index.html">
-        <img src="img/Logo para tienda de .png" alt="La Perla Logo" />
-        </a>
-        <div class="microcopia">
-          <h1>Bienvenidos a La Perla</h1>
-        <p class="subtitle">
-          La perla es una tienda de ropa que te ofrece estilos exoticos y
-          elegantes. Nuestra colección incluye prendas únicas que te harán
-          destacar en cualquier ocasión.
-        </p>
-        </div>
+      <a href="index.html">
+        <img src="icons/una perla brillante .png" alt="Logotipo La Perla" />
+      </a>
+      <div class="microcopia">
+        <h1>La Perla</h1>
+        <p class="subtitle">Moda exótica y elegante para quienes se atreven a destacar.</p>
+      </div>
     </header>
-    <main>
-      <nav class="menu">
-    <ul>
-      <li class="dropdown">
-      <a href="#">Inicio</a>
+
+    <nav class="menu" aria-label="Navegación principal">
+      <ul>
+        <li class="dropdown"><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <a href="#">¿Qué buscas? ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="#">Gafas</a></li>
+            <li><a href="#">Zapatos</a></li>
+            <li><a href="#">Accesorios</a></li>
+            <li><a href="#">Ropa para niño</a></li>
+            <li><a href="#">Divisas retro</a></li>
+          </ul>
         </li>
-      <li class="dropdown">
-      <a href="#">¿Que buscas?</a>
-        <ul class="dropdown-content">
-          <li><a href="#">Gafas</a></li>
-          <li><a href="#">Zapatos</a></li>
-          <li><a href="#">Accesorios</a></li>
-          <li><a href="#">Ropa para niño</a></li>
-          <li><a href="#">Divisas retro</a></li>
-        </ul>
+        <li class="dropdown">
+          <a href="#">Contacto ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="#">WhatsApp</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Correo</a></li>
+          </ul>
         </li>
-      <li class="dropdown">
-        <a href="#">Contacto</a>
-        <ul class="dropdown-content">
-          <li><a href="#">Gafas</a></li>
-          <li><a href="#">Zapatos</a></li>
-          <li><a href="#">Ropa para niño</a></li>
-        </ul>
-        </li>
-        <input type="texto" placeholder="¿Que estas buscando?">
+      </ul>
+      <div class="nav-right">
+        <input type="search" class="search-input" placeholder="Buscar productos..." aria-label="Buscar productos" />
         <ul class="Usuario">
-      <li><a href="login.html">Iniciar Sesión</a></li>
-      <li><a href="login.html">Registrarse</a></li>
-    </ul>
-    </ul>
-  </nav>
-    </main>
+          <li><a href="login.html">Iniciar sesión</a></li>
+          <li><a href="login.html" class="btn-register">Registrarse</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="hero-banner">
+      <p>🚚 <strong>Envío gratis</strong> en pedidos superiores a $150.000 COP &nbsp;·&nbsp; 🏷️ Nuevas colecciones cada semana</p>
+    </div>
+
     <div class="container">
-    <h2 class="gradiente">Productos destacados</h2>
-    <div class="workspace">
-      <div id="card">
+      <h2 class="gradiente">Productos destacados</h2>
+
+      <div class="workspace">
+
+        <article class="card">
           <h2>Gafas Oakley Radeon</h2>
-          <img src="https://www.cyclewear.com.co/cdn/shop/files/oo9403-1236-0-a7801272-dba7-4b67-a1fe-80d709303305_a8b11d9d-b86d-4a9b-95d4-1acecf683b5d.jpg?v=1731092871" alt="Imagen del articulo" />
+          <img src="https://www.cyclewear.com.co/cdn/shop/files/oo9403-1236-0-a7801272-dba7-4b67-a1fe-80d709303305_a8b11d9d-b86d-4a9b-95d4-1acecf683b5d.jpg?v=1731092871" alt="Gafas Oakley Radeon semimetálicas en rojo y azul" loading="lazy" />
           <div class="details">
-          <p class="precio">100.000COP</p>
-          <p class="descripcion">!Extremadamente exoticas¡ </p>
-          <div class="specifications">
-            <h3>Especificaciones:</h3>
-            <ul>
-              <li>Material: Semi-metalicas</li>
-              <li>Colores: Rojo, Azul
+            <p class="precio">$100.000 COP</p>
+            <p class="descripcion">Diseño atrevido para quienes no pasan desapercibidos.</p>
+            <div class="specifications"><h3>Especificaciones</h3><ul><li>Material: Semi-metálicas</li><li>Colores: Rojo, Azul</li></ul></div>
           </div>
+          <button class="button" onclick="addToCart('Gafas Oakley Radeon', 100000)">Agregar al carrito</button>
+        </article>
+
+        <article class="card">
+          <h2>Gafas Oakley Juliet</h2>
+          <img src="https://http2.mlstatic.com/D_NQ_NP_718086-MLA82556363314_032025-O.webp" alt="Gafas Oakley Juliet deportivas amarillo gris naranja" loading="lazy" />
+          <div class="details">
+            <p class="precio">$130.000 COP</p>
+            <p class="descripcion">Modelo Brasil: deportivas, livianas e inconfundibles.</p>
+            <div class="specifications"><h3>Especificaciones</h3><ul><li>Material: 100% Metálicas</li><li>Tallas: S, M, L, XL</li><li>Colores: Amarillo, Gris, Naranja</li></ul></div>
           </div>
-          <a href="#" class="button">Agregar al Carrito</a>
+          <button class="button" onclick="addToCart('Gafas Oakley Juliet', 130000)">Agregar al carrito</button>
+        </article>
+
+        <article class="card">
+          <h2>Camisa Santos F.C. 2012/13</h2>
+          <img src="https://www.camisetasfutbolybaloncesto.com/wp-content/uploads/2023/10/IMG-5812-700x700.jpg" alt="Camiseta retro Santos FC blanca temporada 2012-2013" loading="lazy" />
+          <div class="details">
+            <p class="precio">$110.000 COP</p>
+            <p class="descripcion">La camiseta con la que Neymar se despidió del Santos. Historia pura.</p>
+            <div class="specifications"><h3>Especificaciones</h3><ul><li>Material: Algodón</li><li>Tallas: S, M, L, XL</li><li>Color: Blanco</li></ul></div>
+          </div>
+          <button class="button" onclick="addToCart('Camisa Santos FC', 110000)">Agregar al carrito</button>
+        </article>
+
+        <article class="card">
+          <h2>Milán 2006/07 Visitante</h2>
+          <img src="https://acdn-us.mitiendanube.com/stores/005/114/469/products/3f4fe178d1aa36ff17f2d40d8e00beb3-7729ebbe142b32240517247903644076-1024-1024.webp" alt="Camiseta retro AC Milán visitante temporada 2006-2007" loading="lazy" />
+          <div class="details">
+            <p class="precio">$150.000 COP</p>
+            <p class="descripcion">Retro de colección. Una pieza que pasó a la historia del fútbol.</p>
+            <div class="specifications"><h3>Especificaciones</h3><ul><li>Material: Algodón</li><li>Tallas: S, M, L, XL</li><li>Color: Blanco con rojo</li></ul></div>
+          </div>
+          <button class="button" onclick="addToCart('Milán 2006/07', 150000)">Agregar al carrito</button>
+        </article>
+
+        <article class="card">
+          <h2>Colombia – Edición Centenario</h2>
+          <img src="https://acdn-us.mitiendanube.com/stores/005/114/469/products/sg-11134201-7rdwk-m1fuogxtylag5e-188e32823d59fe52ae17291446393697-1024-1024.webp" alt="Camiseta selección Colombia edición centenario" loading="lazy" />
+          <div class="details">
+            <p class="precio">$130.000 COP <span class="badge-envio">Envío gratis</span></p>
+            <p class="descripcion">Apoya a tu selección con el mejor estilo. Edición limitada.</p>
+            <div class="specifications"><h3>Especificaciones</h3><ul><li>Material: Algodón</li><li>Tallas: S, M, L, XL</li><li>Color: Original selección</li></ul></div>
+          </div>
+          <button class="button" onclick="addToCart('Colombia Centenario', 130000)">Agregar al carrito</button>
+        </article>
+
       </div>
 
-      <div id="card">
-          <h2>Gafas Oakley Juliet </h2>
-          <img src="https://http2.mlstatic.com/D_NQ_NP_718086-MLA82556363314_032025-O.webp" alt="Imagen del articulo" />
-          
-          <div class="details">
-          <p class="precio">130.000COP</p>
-          <p class="descripcion">Modelo Brasil Deportivas Amarillo Gris Naranja Perfectas para el visaje</p>
-  
-          <div class="specifications">
-            <h3>Especificaciones:</h3>
-            <ul>
-              <li>Material: 100% Metalicas</li>
-              <li>Tallas disponibles: S, M, L, XL</li>
-              <li>Colores: Rojo, Azul
-          </div>
-          </div>
-          <a href="#" class="button">Agregar al Carrito</a>
-      </div>
-
-      <div id="card">
-          <h2>Camisa del Santo F.C </h2>
-          <img src="https://www.camisetasfutbolybaloncesto.com/wp-content/uploads/2023/10/IMG-5812-700x700.jpg" alt="Imagen del articulo" />
-          
-          <div class="details">
-          <p class="precio">110.000COP</p>
-          <p class="descripcion">Camisa con la que Neymar jugo el ultimo partido con el Santos 2012/2013 </p>
-  
-          <div class="specifications">
-            <h3>Especificaciones:</h3>
-            <ul>
-              <li>Material: Algodón</li>
-              <li>Tallas disponibles: S, M, L, XL</li>
-              <li>Colores: Blanco
-          </div>
-          </div>
-          <a href="#" class="button"></a>
-      </div>
-      
-      <div id="card">
-          <h2>Milán 2006/2007 Visitante</h2>
-          <img src="https://acdn-us.mitiendanube.com/stores/005/114/469/products/3f4fe178d1aa36ff17f2d40d8e00beb3-7729ebbe142b32240517247903644076-1024-1024.webp" alt="Imagen del articulo" />
-          
-          <div class="details">
-          <p class="precio">150.000COP</p>
-          <p class="descripcion">No solo es retro es una retro que paso a la historia</p>
-  
-          <div class="specifications">
-            <h3>Especificaciones:</h3>
-            <ul>
-              <li>Material: Algodón</li>
-              <li>Tallas disponibles: S, M, L, XL</li>
-              <li>Colores: Blanca con Rojo
-          </div>
-          </div>
-          <a href="#" class="button">Agregar al Carrito</a>
-      </div>
-
-      <div id="card">
-          <h2>Camisa Colombia Edicion Centenario</h2>
-          <img src="https://acdn-us.mitiendanube.com/stores/005/114/469/products/sg-11134201-7rdwk-m1fuogxtylag5e-188e32823d59fe52ae17291446393697-1024-1024.webp" alt="Imagen del articulo" />
-          
-          <div class="details">
-          <p class="precio">130.000COP</p>
-          <p class="descripcion">Apoya a tu seleccion con el mejor de los estilos <b>!Envio Gratis¡</b></p>
-  
-          <div class="specifications">
-            <h3>Especificaciones:</h3>
-            <ul>
-              <li>Material: Algodón</li>
-              <li>Tallas disponibles: S, M, L, XL</li>
-              <li>Colores: Original
-          </div>
-          </div>
-          <a href="#" class="button">Agregar al Carrito</a>
-      </div>
+      <div class="cart-toast" id="cartToast" role="status" aria-live="polite"></div>
     </div>
-    
+
     <footer>
-      <p>&copy; 2024 La Perla. Todos los derechos reservados.</p>
+      <p>&copy; 2025 La Perla. Todos los derechos reservados.</p>
+      <nav aria-label="Pie de página">
+        <a href="login.html">Crear cuenta</a> ·
+        <a href="page.html">Guía de estilo UX</a> ·
+        <a href="guia.html">Flujo de trabajo</a>
+      </nav>
+    </footer>
 
-      <a href="login.html">Volver a login</a>
-    </div>
-    
+    <script>
+      function addToCart(name) {
+        const toast = document.getElementById('cartToast');
+        toast.textContent = '✅ "' + name + '" se agregó a tu carrito';
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2800);
+      }
+    </script>
   </body>
 </html>
