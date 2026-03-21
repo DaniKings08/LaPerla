@@ -1,0 +1,138 @@
+/* ── Estilos para la seccion camisas retro ── */
+/* ── Hero de sección ── */
+.seccion-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+  color: white;
+  text-align: center;
+  padding: 48px 24px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.seccion-hero::before {
+  content: "⚽";
+  position: absolute;
+  font-size: 180px;
+  opacity: 0.04;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.seccion-hero h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+.seccion-hero p {
+  font-size: 15px;
+  color: #d3ab80;
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.badge-retro {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ── Filtros de liga ── */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 16px 8px;
+  background: white;
+}
+.filtro-btn {
+  padding: 7px 18px;
+  border-radius: 20px;
+  border: 1.5px solid var(--secondary);
+  background: transparent;
+  color: var(--dark);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filtro-btn:hover,
+.filtro-btn.activo {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+/* ── Contador de resultados ── */
+.resultado-count {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  padding: 8px 0 0;
+  background: white;
+}
+
+/* ── Grid ── */
+.container {
+  max-width: 92%;
+  margin: 0 auto 32px;
+  background: white;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding-bottom: 24px;
+}
+
+/* ── Badge de liga en la card ── */
+.badge-liga {
+  font-size: 11px;
+  background: #e8f0fe;
+  color: #2a5caa;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+.badge-liga.laliga {
+  background: #fff0e0;
+  color: #d4700a;
+}
+.badge-liga.seriea {
+  background: #fff0f0;
+  color: #c0392b;
+}
+.badge-liga.premier {
+  background: #e8f5e9;
+  color: #1a6b2a;
+}
+.badge-liga.libertad {
+  background: #fef9e0;
+  color: #9c7a00;
+}
+.badge-liga.seleccion {
+  background: #e8f0fe;
+  color: #1a3c8a;
+}
+
+/* ── Sin resultados ── */
+.sin-resultados {
+  display: none;
+  text-align: center;
+  padding: 48px 24px;
+  color: #888;
+  font-size: 15px;
+}
+.sin-resultados span {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 12px;
+}

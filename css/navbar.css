@@ -1,0 +1,162 @@
+/* ============================================
+   navbar.css — Estilos del header y navegación
+   ============================================ */
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(135deg, var(--principal) 0%, var(--primary) 100%);
+  padding: 16px 24px;
+}
+header img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.microcopia h1 {
+  font-size: 1.8rem;
+  color: var(--dark);
+}
+.microcopia .subtitle {
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.menu {
+  background: var(--secondary);
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.menu > ul {
+  list-style: none;
+  display: flex;
+  gap: 0;
+  padding: 0;
+}
+
+.menu .dropdown {
+  position: relative;
+}
+.menu .dropdown:hover {
+  background: var(--light);
+}
+.menu .dropdown > a {
+  text-decoration: none;
+  color: var(--dark);
+  padding: 12px 16px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.menu .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  min-width: 180px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  border-radius: 0 0 8px 8px;
+}
+.menu .dropdown-content li {
+  list-style: none;
+}
+.menu .dropdown-content li a {
+  display: block;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 14px;
+}
+.menu .dropdown-content li a:hover {
+  background: var(--light);
+}
+.menu .dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.search-input {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.7);
+  width: 200px;
+}
+.search-input:focus {
+  outline: none;
+  background: #fff;
+}
+
+.Usuario {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  padding: 0;
+}
+.Usuario li a {
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+.Usuario .btn-register {
+  background: var(--accent);
+  color: white !important;
+  border-radius: 6px;
+}
+
+.hero-banner {
+  background: var(--accent);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--principal);
+  font-size: 13px;
+  color: var(--dark);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-right {
+    flex-wrap: wrap;
+  }
+  .search-input {
+    width: 100%;
+  }
+}

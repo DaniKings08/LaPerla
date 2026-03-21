@@ -1,0 +1,261 @@
+/* ============================================
+   forms.css — Estilos para login.html y registro.html
+   ============================================ */
+
+body {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 620px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+header {
+  background: linear-gradient(135deg, var(--principal) 0%, var(--primary) 100%);
+  padding: 32px 30px;
+  text-align: center;
+  display: block; /* override navbar header flex */
+}
+header h1 {
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+header .subtitle {
+  font-size: 1rem;
+  color: var(--accent);
+}
+
+/* Barra de pasos (solo registro) */
+.steps-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 30px;
+  background: var(--light);
+  gap: 0;
+}
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+.step.active {
+  opacity: 1;
+}
+.step-num {
+  width: 32px;
+  height: 32px;
+  background: var(--secondary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+.step.active .step-num {
+  background: var(--accent);
+}
+.step-label {
+  font-size: 12px;
+  color: var(--dark);
+  font-weight: 500;
+}
+.step-divider {
+  flex: 1;
+  height: 2px;
+  background: var(--secondary);
+  margin: 0 8px 20px;
+  opacity: 0.4;
+}
+
+/* Formulario */
+.demo-form {
+  padding: 28px 32px;
+}
+.demo-form h2 {
+  text-align: center;
+}
+.step-title {
+  font-size: 1.3rem;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+.step-hint {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 20px;
+}
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--dark);
+}
+.hint-inline {
+  font-weight: 400;
+  color: #888;
+  font-size: 12px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.form-control:focus {
+  outline: none;
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(211, 171, 128, 0.25);
+}
+
+/* Fuerza de contraseña */
+.password-strength {
+  height: 5px;
+  background: #eee;
+  border-radius: 4px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+.password-strength span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 4px;
+  transition:
+    width 0.3s,
+    background 0.3s;
+}
+.password-strength span.weak {
+  background: var(--error);
+}
+.password-strength span.medium {
+  background: #f0a500;
+}
+.password-strength span.strong {
+  background: var(--success);
+}
+
+.strength-label {
+  font-size: 12px;
+  margin-top: 4px;
+  font-weight: 600;
+}
+.weak-text {
+  color: var(--error);
+}
+.medium-text {
+  color: #f0a500;
+}
+.strong-text {
+  color: var(--success);
+}
+
+.error-message {
+  color: var(--error);
+  font-size: 13px;
+  margin-top: 5px;
+  display: none;
+}
+
+/* Checkboxes */
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+.check-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--light);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid var(--secondary);
+  font-weight: 400;
+}
+.check-label input {
+  accent-color: var(--accent);
+}
+
+/* Botones */
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  display: inline-block;
+}
+.btn-primary:hover {
+  background: #7a5f57;
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--secondary);
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+/* Confirmación */
+.success-box {
+  text-align: center;
+  padding: 30px 0;
+}
+.success-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+.success-box h2 {
+  font-size: 1.5rem;
+  color: var(--success);
+  margin-bottom: 10px;
+}
+.success-box p {
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (max-width: 500px) {
+  .demo-form {
+    padding: 20px;
+  }
+}

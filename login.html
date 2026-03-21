@@ -3,184 +3,183 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="icons/una perla brillante .png" type="image/x-icon" />
-    <link rel="stylesheet" href="login.css" />
-    <title>La Perla – Crea tu cuenta</title>
+    <link rel="shortcut icon" href="icons/perla.png" type="image/x-icon" />
+    <title>La Perla – Inicia sesión</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/forms.css" />
   </head>
-  <body>
+  <body class="form-page">
     <div class="container">
-
       <header>
-        <!-- PUNTO 2 – Tono cercano: bienvenida motivadora, no burocrática -->
         <h1>Bienvenido a La Perla</h1>
-        <p class="subtitle">Crea tu cuenta y descubre estilos únicos que te harán brillar.</p>
+        <p class="subtitle">
+          ¡Hola! Ingresa y descubre estilos únicos que te harán brillar.
+        </p>
       </header>
 
-      <!-- PUNTO 3 – Arquitectura: barra de progreso muestra en qué paso está el usuario -->
-      <div class="steps-bar">
-        <div class="step active" id="step-indicator-1">
-          <span class="step-num">1</span>
-          <span class="step-label">Tu información</span>
-        </div>
-        <div class="step-divider"></div>
-        <div class="step" id="step-indicator-2">
-          <span class="step-num">2</span>
-          <span class="step-label">Tus preferencias</span>
-        </div>
-        <div class="step-divider"></div>
-        <div class="step" id="step-indicator-3">
-          <span class="step-num">3</span>
-          <span class="step-label">¡Listo!</span>
-        </div>
-      </div>
-
       <div class="demo-form">
-
-        <!-- ══════════════════ PASO 1 ══════════════════ -->
+        <!-- PASO 1: Credenciales -->
         <div id="step1">
-          <!-- PUNTO 4 – Título orientado al usuario, no al formulario -->
           <h2 class="step-title">Cuéntanos quién eres</h2>
-          <!-- PUNTO 2 – Tono transparente y cercano: anticipar la duda de privacidad -->
-          <p class="step-hint">Solo necesitamos unos datos básicos. No compartimos tu información con nadie.</p>
-
-          <div class="form-group">
-            <!-- PUNTO 4 – Label descriptivo: "Tu nombre completo" en vez de "Nombre" -->
-            <label for="name">Tu nombre</label>
-            <input type="text" id="name" class="form-control" placeholder="Ej: Ana Martínez" autocomplete="given-name" />
-            <!-- PUNTO 6 – Error amigable: explica qué falta sin culpar -->
-            <div class="error-message" id="nameError">Ingresa tu nombre para que podamos saludarte.</div>
-          </div>
-
-          <div class="form-group">
-            <label for="lastname">Tu apellido</label>
-            <input type="text" id="lastname" class="form-control" placeholder="Ej: Gómez" autocomplete="family-name" />
-            <div class="error-message" id="lastnameError">Escribe tu apellido para continuar.</div>
-          </div>
+          <p class="step-hint">
+            Solo necesitamos unos datos básicos. No compartimos tu información
+            con nadie.
+          </p>
 
           <div class="form-group">
             <label for="email">Correo electrónico</label>
-            <input type="email" id="email" class="form-control" placeholder="tu@correo.com" autocomplete="email" />
-            <!-- PUNTO 6 – Error humano: dice qué corregir, no solo "campo inválido" -->
-            <div class="error-message" id="emailError">Ups, parece que el correo no es válido. Prueba con nombre@correo.com</div>
-          </div>
-
-          <div class="form-group">
-            <!-- PUNTO 4 – Hint inline reduce errores antes de que sucedan -->
-            <label for="password">Contraseña <span class="hint-inline">(mínimo 8 caracteres)</span></label>
-            <input type="password" id="password" class="form-control" placeholder="Crea una contraseña segura" autocomplete="new-password" />
-            <!-- PUNTO 5 – Indicador visual de fortaleza: legibilidad del estado -->
-            <div class="password-strength" id="strengthBar"><span></span></div>
-            <div class="strength-label" id="strengthLabel"></div>
-            <div class="error-message" id="passwordError">La contraseña debe tener al menos 8 caracteres.</div>
-          </div>
-
-          <!-- PUNTO 4 – CTA: verbo que describe la acción que ocurre -->
-          <button type="button" class="btn-primary" id="btnStep1">Continuar →</button>
-        </div>
-
-        <!-- ══════════════════ PASO 2 ══════════════════ -->
-        <div id="step2" style="display:none">
-          <!-- PUNTO 1 – Recolectar información del usuario para personalizar -->
-          <h2 class="step-title">¿Qué te gusta más?</h2>
-          <p class="step-hint">Esto nos ayuda a mostrarte los productos que más se adaptan a tu estilo.</p>
-
-          <div class="form-group">
-            <label for="newsletter">Novedades y ofertas</label>
-            <select id="newsletter" class="form-control">
-              <option value="">Selecciona una opción</option>
-              <!-- PUNTO 2 – Opciones con tono positivo, no técnico -->
-              <option value="yes">Sí, quiero recibir novedades</option>
-              <option value="no">Por ahora no, gracias</option>
-            </select>
-            <div class="error-message" id="newsletterError">Elige una opción para continuar.</div>
-          </div>
-
-          <div class="form-group">
-            <label>Estilos de tu interés <span class="hint-inline">(puedes elegir varios)</span></label>
-            <!-- PUNTO 1 – Datos de perfil del usuario: permiten personalización futura -->
-            <div class="checkbox-group">
-              <label class="check-label"><input type="checkbox" value="retro"> Retro / Vintage</label>
-              <label class="check-label"><input type="checkbox" value="deportivo"> Deportivo</label>
-              <label class="check-label"><input type="checkbox" value="elegante"> Elegante</label>
-              <label class="check-label"><input type="checkbox" value="casual"> Casual</label>
+            <input
+              type="email"
+              id="email"
+              class="form-control"
+              placeholder="tu@correo.com"
+              autocomplete="email"
+            />
+            <div class="error-message" id="emailError">
+              Ups, parece que el correo no es válido. Prueba con
+              nombre@correo.com
             </div>
           </div>
 
-          <div class="btn-row">
-            <button type="button" class="btn-ghost" id="btnBack">← Volver</button>
-            <!-- PUNTO 4 – CTA final: verbo de acción que refleja lo que se va a crear -->
-            <button type="button" class="btn-primary" id="btnStep2">Crear mi cuenta</button>
+          <div class="form-group">
+            <label for="password">Contraseña </label>
+
+            <input
+              type="password"
+              id="password"
+              class="form-control"
+              placeholder="Ingresa tu contraseña"
+              autocomplete="current-password"
+            />
+            <div class="error-message" id="passwordError">
+              La contraseña debe tener al menos 8 caracteres.
+            </div>
           </div>
+
+          <!-- Error de Firebase -->
+          <div
+            class="error-message"
+            id="firebaseError"
+            style="display: block; margin-bottom: 12px"
+          ></div>
+
+          <button type="button" class="btn-primary" id="btnStep1">
+            Continuar →
+          </button>
+
+          <p style="margin-top: 16px; font-size: 13px; color: #888">
+            ¿No tienes cuenta?
+            <a href="registro.html" style="color: var(--accent)"
+              >Regístrate aquí</a
+            >
+          </p>
         </div>
+      </div>
+    </div>
 
-        <!-- ══════════════════ PASO 3 – CONFIRMACIÓN ══════════════════ -->
-        <div id="step3" style="display:none">
-          <div class="success-box">
-            <div class="success-icon">🎉</div>
-            <!-- PUNTO 5 – Confirmación positiva: "¡Listo!" en lugar de "Proceso completado" -->
-            <h2>¡Tu cuenta está lista!</h2>
-            <!-- PUNTO 6 – Mensaje de éxito: indica el siguiente paso para no dejar al usuario sin rumbo -->
-            <p>Revisa tu correo para confirmar tu registro.<br>Después podrás explorar todos nuestros productos.</p>
-            <a href="index.html" class="btn-primary" style="display:inline-block;margin-top:20px;text-decoration:none">Ver productos →</a>
-          </div>
-        </div>
+    <script type="module">
+      import { loginUsuario } from "./js/auth.js";
+      import { migrarCarritoLocal as migrar } from "./js/carrito.js";
 
-      </div><!-- /demo-form -->
-    </div><!-- /container -->
-
-    <script>
-      // ── Fuerza de contraseña ──
-      document.getElementById('password').addEventListener('input', function () {
-        const span = document.querySelector('#strengthBar span');
-        const label = document.getElementById('strengthLabel');
-        const v = this.value.length;
-        // PUNTO 7 – Iteración: texto de nivel añadido tras revisión de usabilidad
-        if (v === 0)       { span.style.width='0%';   span.className='';       label.textContent=''; label.className='strength-label'; }
-        else if (v < 6)    { span.style.width='33%';  span.className='weak';   label.textContent='Contraseña débil'; label.className='strength-label weak-text'; }
-        else if (v < 10)   { span.style.width='66%';  span.className='medium'; label.textContent='Contraseña media'; label.className='strength-label medium-text'; }
-        else               { span.style.width='100%'; span.className='strong'; label.textContent='Contraseña fuerte ✓'; label.className='strength-label strong-text'; }
-      });
-
-      function showError(el, show) {
-        el.style.display = show ? 'block' : 'none';
-      }
-
-      // ── Paso 1 ──
-      document.getElementById('btnStep1').addEventListener('click', function () {
-        const name     = document.getElementById('name').value.trim();
-        const lastname = document.getElementById('lastname').value.trim();
-        const email    = document.getElementById('email').value.trim();
-        const password = document.getElementById('password').value;
-        const emailOk  = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-
-        showError(document.getElementById('nameError'),     !name);
-        showError(document.getElementById('lastnameError'), !lastname);
-        showError(document.getElementById('emailError'),    !emailOk);
-        showError(document.getElementById('passwordError'), password.length < 8);
-
-        if (name && lastname && emailOk && password.length >= 8) {
-          document.getElementById('step1').style.display = 'none';
-          document.getElementById('step2').style.display = 'block';
-          document.getElementById('step-indicator-2').classList.add('active');
+      const $ = (id) => document.getElementById(id);
+      const show = (id) => {
+        $(id).style.display = "block";
+      };
+      const hide = (id) => {
+        $(id).style.display = "none";
+      };
+      const err = (id, msg) => {
+        const el = $(id);
+        if (!el) return;
+        if (msg) {
+          el.textContent = msg;
+          el.style.display = "block";
+        } else {
+          el.style.display = "none";
         }
-      });
+      };
 
-      // ── Volver ──
-      document.getElementById('btnBack').addEventListener('click', function () {
-        document.getElementById('step2').style.display = 'none';
-        document.getElementById('step1').style.display = 'block';
-        document.getElementById('step-indicator-2').classList.remove('active');
-      });
+      document.addEventListener("DOMContentLoaded", () => {
+        $("btnStep1").addEventListener("click", async () => {
+          const email = $("email").value.trim();
+          const password = $("password").value;
+          const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
-      // ── Paso 2 ──
-      document.getElementById('btnStep2').addEventListener('click', function () {
-        const newsletter = document.getElementById('newsletter').value;
-        showError(document.getElementById('newsletterError'), !newsletter);
-        if (!newsletter) return;
+          err(
+            "emailError",
+            emailValido
+              ? ""
+              : "¡ups! El correo electrónico no puede estar vacío.",
+          );
+          err(
+            "passwordError",
+            password.length ? "" : "¡ups! La contraseña no puede estar vacía.",
+          );
+          err("firebaseError", "");
 
-        document.getElementById('step2').style.display = 'none';
-        document.getElementById('step3').style.display = 'block';
-        document.getElementById('step-indicator-3').classList.add('active');
+          if (!emailValido || password.length < 8) return;
+
+          $("btnStep1").textContent = "Verificando…";
+          $("btnStep1").disabled = true;
+
+          try {
+            const user = await loginUsuario(email, password);
+            await migrar(user.uid);
+
+            // Al iniciar sesión correctamente, redirigimos de inmediato al índice.
+            window.location.href = "index.html";
+            return;
+          } catch (e) {
+            const msgs = {
+              "auth/user-not-found":
+                "No encontramos una cuenta con ese correo.",
+              "auth/wrong-password":
+                "Contraseña incorrecta. Inténtalo de nuevo.",
+              "auth/invalid-credential": "Correo o contraseña incorrectos.",
+              "auth/too-many-requests":
+                "Demasiados intentos. Espera un momento.",
+            };
+            err(
+              "firebaseError",
+              msgs[e.code] || "Error al iniciar sesión. Intenta de nuevo.",
+            );
+          } finally {
+            $("btnStep1").textContent = "Continuar →";
+            $("btnStep1").disabled = false;
+          }
+        });
+
+        // Permitir disparar el mismo flujo con la tecla Enter
+        ["email", "password"].forEach((id) => {
+          $(id).addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              $("btnStep1").click();
+            }
+          });
+        });
+
+        $("btnStep1").addEventListener("keydown", (e) => {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            $("btnStep1").click();
+          }
+        });
+
+        $("btnStep2").addEventListener("click", () => {
+          if (!$("newsletter").value) {
+            err("newsletterError", "Elige una opción.");
+            return;
+          }
+          err("newsletterError", "");
+          hide("step2");
+          show("step3");
+        });
+
+        $("btnBack").addEventListener("click", () => {
+          hide("step2");
+          show("step1");
+        });
       });
     </script>
   </body>

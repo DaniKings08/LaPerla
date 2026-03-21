@@ -1,0 +1,93 @@
+/* ============================================
+   base.css — Variables y estilos globales
+   Compartido por TODAS las páginas
+   ============================================ */
+
+:root {
+  --principal: #eae0c8;
+  --primary: #fde4bc;
+  --secondary: #d3ab80;
+  --accent: #96786f;
+  --light: #fff4e2;
+  --dark: #333;
+  --success: #2d7a3a;
+  --error: #dc3545;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--primary);
+  color: var(--dark);
+}
+
+/* Overlay de login rápido */
+.login-overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 9999;
+  padding: 16px;
+}
+
+.login-modal {
+  width: min(400px, 100%);
+  background: var(--light);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.login-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: var(--dark);
+}
+
+.login-modal h2 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.login-modal p {
+  margin-bottom: 16px;
+  color: #555;
+}
+
+.login-modal .form-group {
+  margin-bottom: 12px;
+}
+
+.login-modal .form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.login-modal .form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.login-modal .error-message {
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: var(--error);
+  min-height: 1.1em;
+}

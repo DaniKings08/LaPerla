@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="icons/perla.png" type="image/x-icon" />
+    <title>La Perla – Crea tu cuenta</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+  </head>
+  <body class="form-page">
+    <div class="container">
+      <header>
+        <h1>Bienvenido a La Perla</h1>
+        <p class="subtitle">
+          ¡Hola! Crea tu cuenta y descubre estilos únicos que te harán brillar.
+        </p>
+      </header>
+
+      <!-- Barra de progreso -->
+      <div class="steps-bar">
+        <div class="step active" id="step-indicator-1">
+          <span class="step-num">1</span>
+          <span class="step-label">Tu información</span>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step" id="step-indicator-2">
+          <span class="step-num">2</span>
+          <span class="step-label">Tus preferencias</span>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step" id="step-indicator-3">
+          <span class="step-num">3</span>
+          <span class="step-label">¡Listo!</span>
+        </div>
+      </div>
+
+      <div class="demo-form">
+        <!-- PASO 1 -->
+        <div id="step1">
+          <h2 class="step-title">Cuéntanos quién eres</h2>
+          <p class="step-hint">
+            Solo necesitamos unos datos básicos. No compartimos tu información
+            con nadie.
+          </p>
+
+          <div class="form-group">
+            <label for="name">Tu nombre</label>
+            <input
+              type="text"
+              id="name"
+              class="form-control"
+              placeholder="Ej: Ana Martínez"
+              autocomplete="given-name"
+            />
+            <div class="error-message" id="nameError">
+              Ingresa tu nombre para que podamos saludarte.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="lastname">Tu apellido</label>
+            <input
+              type="text"
+              id="lastname"
+              class="form-control"
+              placeholder="Ej: Gómez"
+              autocomplete="family-name"
+            />
+            <div class="error-message" id="lastnameError">
+              Escribe tu apellido para continuar.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              class="form-control"
+              placeholder="tu@correo.com"
+              autocomplete="email"
+            />
+            <div class="error-message" id="emailError">
+              Ups, parece que el correo no es válido.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="password"
+              >Contraseña
+              <span class="hint-inline">(mínimo 8 caracteres)</span></label
+            >
+            <input
+              type="password"
+              id="password"
+              class="form-control"
+              placeholder="Crea una contraseña segura"
+              autocomplete="new-password"
+            />
+            <div class="password-strength" id="strengthBar"><span></span></div>
+            <div class="strength-label" id="strengthLabel"></div>
+            <div class="error-message" id="passwordError">
+              La contraseña debe tener al menos 8 caracteres.
+            </div>
+          </div>
+
+          <!-- Error Firebase -->
+          <div
+            class="error-message"
+            id="firebaseError"
+            style="display: block; margin-bottom: 12px"
+          ></div>
+
+          <button type="button" class="btn-primary" id="btnStep1">
+            Continuar →
+          </button>
+        </div>
+
+        <!-- PASO 2 -->
+        <div id="step2" style="display: none">
+          <h2 class="step-title">¿Qué te gusta más?</h2>
+          <p class="step-hint">
+            Esto nos ayuda a mostrarte los productos que más se adaptan a tu
+            estilo.
+          </p>
+
+          <div class="form-group">
+            <label for="newsletter">Novedades y ofertas</label>
+            <select id="newsletter" class="form-control">
+              <option value="">Selecciona una opción</option>
+              <option value="yes">Sí, quiero recibir novedades</option>
+              <option value="no">Por ahora no, gracias</option>
+            </select>
+            <div class="error-message" id="newsletterError">
+              Elige una opción para continuar.
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label
+              >Estilos de tu interés
+              <span class="hint-inline">(puedes elegir varios)</span></label
+            >
+            <div class="checkbox-group">
+              <label class="check-label"
+                ><input type="checkbox" value="retro" /> Retro / Vintage</label
+              >
+              <label class="check-label"
+                ><input type="checkbox" value="deportivo" /> Deportivo</label
+              >
+              <label class="check-label"
+                ><input type="checkbox" value="elegante" /> Elegante</label
+              >
+              <label class="check-label"
+                ><input type="checkbox" value="casual" /> Casual</label
+              >
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn-ghost" id="btnBack">
+              ← Volver
+            </button>
+            <button type="button" class="btn-primary" id="btnStep2">
+              Crear mi cuenta
+            </button>
+          </div>
+        </div>
+
+        <!-- PASO 3 -->
+        <div id="step3" style="display: none">
+          <div class="success-box">
+            <div class="success-icon">🎉</div>
+            <h2>¡Tu cuenta está lista!</h2>
+            <p>
+              Registro exitoso. Ya puedes explorar todos nuestros productos.
+            </p>
+            <a
+              href="index.html"
+              class="btn-primary"
+              style="
+                display: inline-block;
+                margin-top: 20px;
+                text-decoration: none;
+              "
+            >
+              Ver productos →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module">
+      import { registrarUsuario } from "./js/auth.js";
+
+      const $ = (id) => document.getElementById(id);
+      const show = (id) => ($(id).style.display = "block");
+      const hide = (id) => ($(id).style.display = "none");
+      const err = (id, msg) => {
+        const el = $(id);
+        if (msg) {
+          el.textContent = msg;
+          el.style.display = "block";
+        } else el.style.display = "none";
+      };
+
+      // Indicador de fortaleza de contraseña
+      $("password").addEventListener("input", () => {
+        const v = $("password").value;
+        const bar = $("strengthBar").querySelector("span");
+        const label = $("strengthLabel");
+        let pct = 0,
+          txt = "",
+          color = "#e74c3c";
+        if (v.length >= 8) pct = 40;
+        if (/[A-Z]/.test(v)) pct += 20;
+        if (/[0-9]/.test(v)) pct += 20;
+        if (/[^A-Za-z0-9]/.test(v)) pct += 20;
+        if (pct <= 40) {
+          txt = "Débil";
+          color = "#e74c3c";
+        } else if (pct <= 60) {
+          txt = "Regular";
+          color = "#f39c12";
+        } else if (pct <= 80) {
+          txt = "Buena";
+          color = "#27ae60";
+        } else {
+          txt = "Excelente";
+          color = "#2ecc71";
+        }
+        bar.style.cssText = `display:block;height:4px;border-radius:2px;background:${color};width:${pct}%;transition:all 0.3s`;
+        label.textContent = v.length ? txt : "";
+        label.style.color = color;
+      });
+
+      // Avanzar al paso 2
+      $("btnStep1").addEventListener("click", () => {
+        const name = $("name").value.trim();
+        const last = $("lastname").value.trim();
+        const email = $("email").value.trim();
+        const pass = $("password").value;
+
+        err("nameError", name ? "" : "Ingresa tu nombre.");
+        err("lastnameError", last ? "" : "Ingresa tu apellido.");
+        err(
+          "emailError",
+          /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "Correo inválido.",
+        );
+        err("passwordError", pass.length >= 8 ? "" : "Mínimo 8 caracteres.");
+
+        if (
+          !name ||
+          !last ||
+          !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+          pass.length < 8
+        )
+          return;
+
+        hide("step1");
+        show("step2");
+        $("step-indicator-2").classList.add("active");
+      });
+
+      $("btnBack").addEventListener("click", () => {
+        hide("step2");
+        show("step1");
+      });
+
+      // Crear cuenta en Firebase
+      $("btnStep2").addEventListener("click", async () => {
+        if (!$("newsletter").value) {
+          err("newsletterError", "Elige una opción.");
+          return;
+        }
+        err("newsletterError", "");
+
+        const estilos = [
+          ...document.querySelectorAll(".checkbox-group input:checked"),
+        ].map((i) => i.value);
+
+        $("btnStep2").textContent = "Creando cuenta…";
+        $("btnStep2").disabled = true;
+
+        try {
+          await registrarUsuario({
+            nombre: $("name").value.trim(),
+            apellido: $("lastname").value.trim(),
+            email: $("email").value.trim(),
+            password: $("password").value,
+            newsletter: $("newsletter").value,
+            estilos,
+          });
+          hide("step2");
+          show("step3");
+          $("step-indicator-3").classList.add("active");
+        } catch (e) {
+          const msgs = {
+            "auth/email-already-in-use": "Ya existe una cuenta con ese correo.",
+            "auth/weak-password": "La contraseña es muy débil.",
+            "auth/invalid-email": "El correo no tiene un formato válido.",
+          };
+          err(
+            "firebaseError",
+            msgs[e.code] || "Error al crear la cuenta. Intenta de nuevo.",
+          );
+          hide("step2");
+          show("step1");
+        } finally {
+          $("btnStep2").textContent = "Crear mi cuenta";
+          $("btnStep2").disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>
